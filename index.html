@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trivia Game</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <main>
+        <section class="trivia_section">
+            <div class="trivia_container">
+                <h1 class="title">Trivia Game</h1>
+
+                <div id="container" class="contador_respuestas">
+                    <span> Correctas: <strong id="correctas">0</strong></span>
+                    <span> Incorrectas: <strong id="incorrectas">0</strong></span>
+                </div>
+
+
+                <div id="loader"></div>
+
+                <form id="form_container" class="form_question">
+                    <div id="question_container">
+                       
+                    </div>
+                    <div id="mostrar_explicacion">
+                        <p id="respuesta_correcta" ></p>
+                        <p id="explicacion"></p>
+                    </div>
+                    <div class="submit_container">
+
+                        <button type="submit" id="btn_enviar" class="button">Enviar Respuesta</button>
+                        <button type="button" class="button" id="btn_siguiente">Siguiente</button>
+                    </div>
+                </form>
+                
+
+            </div>
+            
+        </section>
+    </main>
+   
+    <script src="js/main.js"></script>
+</body>
+</html>

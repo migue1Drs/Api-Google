@@ -1,0 +1,178 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+:root{
+    --bg-main-color : #eda;
+    --bg-form-color :#f5f5dc;
+    --bg-explicacion-color: rgba(237, 238, 188, 0.733);  
+
+
+}
+p {
+  text-wrap: pretty;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: var(--bg-main-color);
+    color: #222
+}
+h1{
+    text-align: center;
+}
+.trivia_section{
+    width: 100%;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 4rem 1rem;
+}
+.trivia_container{
+    width: 80%;
+    max-width: 1200px;
+    background-color:var(--bg-form-color);
+    border-radius: .8rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 2rem;
+    box-shadow: 0 0 10px rgba(0,0,0,.1);
+}
+.form_question{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+#question_container{
+    display: flex;
+    flex-direction: column;
+    gap:1rem;
+}
+
+.question{
+    display: flex;
+    flex-direction: column;
+    border:none;
+}
+
+.options_container{
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    margin-top: 1rem;
+    padding-left: .5rem;
+
+}
+.option{
+    display: flex;
+    gap: .5rem;
+    align-items:center;
+}
+
+#mostrar_explicacion{
+    flex-direction:column;
+    gap:.8rem;
+    padding:1rem;
+    background-color: var(--bg-explicacion-color);
+    border-radius: .4rem;
+    display: none;
+}
+.contador_respuestas{
+    font-size: 1.2rem;
+    display: flex;
+    justify-content: space-around;
+    padding: .5rem;
+}
+.submit_container{
+   align-self: center;
+}
+legend{
+    display: flex;
+    justify-content: space-between;
+    gap: .4rem;
+}
+.button{
+    background-color: var(--bg-main-color);
+    color: #333;
+    padding: .7rem 1.4rem;
+    border-radius: .4rem;
+    font-size: 1rem;
+    border: none;
+    box-shadow: 0 0 .1rem #333;
+    cursor: pointer;
+}
+#btn_enviar{
+    display: none;
+}
+#btn_siguiente{
+    display: none;
+}
+#btn_recargar{
+    margin:auto
+}
+#loader{
+    width: 30px;
+    height: 30px;
+    border: 5px solid #f0ecec;
+    border-top: 5px solid var(--bg-main-color);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    align-self: center;
+}
+
+.error{
+    color:red;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+.correcta {
+    background-color: #d4edda; 
+    border: 1px solid #c3e6cb; 
+    color: #155724;
+    padding: 5px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.incorrecta {
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb; 
+    color: #721c24;
+    padding: 5px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+
+.question input[type="radio"]:checked:disabled + label {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+.span_marca{
+    width: 35px;
+    height: 35px;
+    display: inline-block;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    vertical-align: middle;
+}
+@keyframes spin {
+    0% { transform: rotate(0deg)}
+    100% { transform: rotate(360deg)}
+}
+
+@media screen and (max-width: 768px){   
+    .trivia_container{
+        width: 95%;
+        padding: 1rem;
+    }
+    .span_marca{
+        width: 60px;
+        height: 50px;
+    }
+}
